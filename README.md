@@ -38,6 +38,9 @@ Business Model Canvas: como construir seu modelo de negócio?</a></li>
   <ul>
     <li><a href='https://drive.google.com/file/d/1P82tcZbRugANLxls3Z-4HjjzbUrTN6RV/view?usp=sharing'>Exercício 05</a></li>
     <li><a href='https://drive.google.com/file/d/1cNARAo23IjSHC3-_-t5Ukq-VPa5XPZ7Q/view?usp=sharing'>Revisão 01</a></li>
+    <li><a href='https://drive.google.com/file/d/11QvRpERh3OJQyOuer9oiWI-nkhkPfZuP/view?usp=drive_link'>Revisão 02</a></li>
+    <li><a href='https://drive.google.com/file/d/1UFiHtNPKHJmdfdbnfsBygRJZ5rYOya-R/view?usp=drive_link'>Gabarito - Revisão 01</a></li>
+    <li><a href='https://drive.google.com/file/d/1bon71gG8E-oUnj57OOfy8Kj0ywLrfNz4/view?usp=drive_link'>Gabarito - Revisão 02</a></li>
   </ul>
 </p>
 <h2>Noções de Robótica</h2>
